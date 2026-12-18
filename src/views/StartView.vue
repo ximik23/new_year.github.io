@@ -12,7 +12,7 @@
       <template #footer>
         <div class="flex flex-col gap-4">
           <span class="text-lg font-medium">$29 / month</span>
-          <Button class="w-full">Upgrade</Button>
+          <Button class="w-full">Upgrade </Button>
         </div>
       </template>
     </Card>
